@@ -1,6 +1,40 @@
-<p align="center"><img src="assets/logo-wordmark.svg" alt="Epic Disk Doctor" width="520"></p>
+<p align="center"><img src="assets/banner.svg" alt="Epic Disk Doctor banner" width="100%"></p>
 
-<p align="center">Licencia/License: MIT · Python 3.8+ · Windows + Linux/Heroic · stdlib only</p>
+<p align="center"><img src="assets/logo.svg" alt="Epic Disk Doctor logo" width="96" height="96"></p>
+
+<p align="center"><b>Find the Epic games that would re-download, repair install records, and reclaim cache/orphan space - safely.</b><br>
+<b>Encuentra los juegos de Epic que se volverían a descargar, repara los registros y recupera espacio, sin riesgo.</b></p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="Python 3.8+" src="https://img.shields.io/badge/python-3.8%2B-3776ab?logo=python&logoColor=white">
+  <img alt="Windows | Linux (Heroic)" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20(Heroic)-555">
+  <img alt="Free" src="https://img.shields.io/badge/price-free-3fb950">
+  <img alt="Status: alpha" src="https://img.shields.io/badge/status-alpha-orange">
+  <a href="https://github.com/lordciber12/epic-disk-doctor/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/lordciber12/epic-disk-doctor?include_prereleases"></a>
+  <a href="https://github.com/lordciber12/epic-disk-doctor/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/lordciber12/epic-disk-doctor?style=flat"></a>
+</p>
+
+<p align="center"><sub>Unofficial tool, not affiliated with Epic Games, Inc. or Heroic Games Launcher · Herramienta no oficial, sin afiliación con Epic Games, Inc. ni con Heroic Games Launcher.</sub></p>
+
+<h3 align="center">⬇️ DOWNLOAD · DESCARGAR</h3>
+
+<p align="center"><a href="https://github.com/lordciber12/epic-disk-doctor/releases/latest"><img alt="Download latest release" src="https://img.shields.io/badge/Download-latest%20release-3fb950?style=for-the-badge&logo=github"></a></p>
+
+<p align="center"><b>Quick install · Instalación rápida</b></p>
+
+```
+pip install git+https://github.com/lordciber12/epic-disk-doctor.git
+epic-disk-doctor scan
+```
+
+<p align="center"><sub>Read-only scan, changes nothing · Escaneo de solo lectura, no cambia nada. (Requires Python 3.8+ and git · Requiere Python 3.8+ y git.)</sub></p>
+
+<p align="center">⭐ <b>Star the repo / Dale una estrella al repo</b> if it saves you a re-download · si te ahorra una descarga.</p>
+
+<p align="center"><a href="#english">English ↓</a> · <a href="#espanol">Español ↓</a></p>
+
+<a id="espanol"></a>
 
 # Epic Disk Doctor
 
@@ -10,6 +44,24 @@ Herramienta gratuita y de código abierto (MIT), solo Python 3.8+ y biblioteca e
 Autor: Anthony Atencio (Elementx Corporation).
 
 > ⚠️ **Estado: v0.1 (motor + CLI + GUI + marca).** Probada solo con estructuras de carpetas *simuladas* en pruebas automáticas. **Aún NO verificada contra un Epic Games Launcher real de Windows ni contra un Heroic real.** Lee las [limitaciones](#limitaciones) antes de usar `--apply`.
+
+## Descarga
+
+1. **Descarga:** ve a la [última release](https://github.com/lordciber12/epic-disk-doctor/releases/latest) o instala con `pip install git+https://github.com/lordciber12/epic-disk-doctor.git`. Las releases de GitHub incluyen el archivo del código fuente (zip/tar.gz); si aún no hay ninguna publicada, usa `pip`. **Todavía no ofrecemos un ejecutable ni un zipapp** (no se ha construido ni probado).
+2. **Ejecuta el escaneo (solo informe):** `epic-disk-doctor scan` no cambia nada.
+3. **Revisa antes de arreglar:** mira el simulacro de `repair`/`clean`; solo con `--apply` se actúa, con copia de seguridad y **cuarentena, nunca borrado**.
+
+Requisito: Python 3.8+ (solo biblioteca estándar). La interfaz gráfica necesita `tkinter`.
+
+## ✨ Por qué te va a gustar
+
+- 🌙 **Interfaz oscura** con tarjetas de resumen y barras de GB (ver mockups abajo).
+- 🧪 **Simulacro por defecto:** nada cambia hasta que añades `--apply`.
+- 🛟 **Cuarentena, no borrado:** todo se puede restaurar.
+- 🖥️🐧 **Windows + Linux/Heroic** en una sola herramienta.
+- 🌍 **Español / English** (`--lang es|en`).
+
+⭐ **¿Te sirve? Dale una estrella al repo.**
 
 ## Qué hace y por qué
 
@@ -75,9 +127,9 @@ Ventana con tema oscuro (necesita `tkinter`), tarjetas de resumen, barras de GB 
 
 > ⚠️ **Honestidad:** las imágenes siguientes son **ilustraciones (mockups) con datos de ejemplo, no capturas reales**. La GUI **aún no se ha verificado en una pantalla real, ni en Windows, ni con Heroic.**
 
-![Resumen (mockup)](assets/mockup-summary.svg)
-![Juegos (mockup)](assets/mockup-games.svg)
-![Limpieza (mockup)](assets/mockup-clean.svg)
+![Resumen (mockup ilustrativo, no captura real)](assets/mockup-summary.svg)
+![Juegos (mockup ilustrativo, no captura real)](assets/mockup-games.svg)
+![Limpieza (mockup ilustrativo, no captura real)](assets/mockup-clean.svg)
 
 ## Restaurar
 
@@ -127,12 +179,30 @@ Más: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) · [docs/EXAMPLE_OUTPUT.md](d
 
 # Epic Disk Doctor (English)
 
-License: MIT · Python 3.8+ · Windows + Linux/Heroic · stdlib only
+License: MIT · Python 3.8+ · Windows + Linux/Heroic · stdlib only (see badges at the top)
 
 Free, open-source (MIT) tool; pure Python 3.8+, standard library only. No network, no telemetry, no paid dependencies.
 Author: Anthony Atencio (Elementx Corporation).
 
 > ⚠️ **Status: v0.1 (core engine + CLI + GUI + branding).** Tested only against *simulated* folder layouts in automated tests. **NOT yet verified against a real Windows Epic Games Launcher or a real Heroic install.** Read the [limitations](#limitations) before using `--apply`.
+
+## Download
+
+1. **Download:** go to the [latest release](https://github.com/lordciber12/epic-disk-doctor/releases/latest) or install with `pip install git+https://github.com/lordciber12/epic-disk-doctor.git`. GitHub releases include the source archive (zip/tar.gz); if none is published yet, use `pip`. **We do not offer an executable or a zipapp yet** (none has been built or tested).
+2. **Run the scan (report only):** `epic-disk-doctor scan` changes nothing.
+3. **Review before fixing:** look at the `repair`/`clean` dry-run first; only `--apply` acts, with a backup and **quarantine, never deletion**.
+
+Requirement: Python 3.8+ (standard library only). The GUI needs `tkinter`.
+
+## ✨ Why you will like it
+
+- 🌙 **Dark UI** with summary cards and GB bars (see the mockups below).
+- 🧪 **Dry-run by default:** nothing changes until you add `--apply`.
+- 🛟 **Quarantine, not delete:** everything can be restored.
+- 🖥️🐧 **Windows + Linux/Heroic** in one tool.
+- 🌍 **Español / English** (`--lang es|en`).
+
+⭐ **Useful? Star the repo.**
 
 ## What and why
 
@@ -198,9 +268,9 @@ Dark-theme window (needs `tkinter`) with summary cards, per-item GB bars and ani
 
 > ⚠️ **Honesty note:** the images below are **illustrative mockups with sample data, not real screenshots**. The GUI has **not yet been verified on a real display, on Windows, or with Heroic.**
 
-![Summary (mockup)](assets/mockup-summary.svg)
-![Games (mockup)](assets/mockup-games.svg)
-![Cleanup (mockup)](assets/mockup-clean.svg)
+![Summary (illustrative mockup, not a real screenshot)](assets/mockup-summary.svg)
+![Games (illustrative mockup, not a real screenshot)](assets/mockup-games.svg)
+![Cleanup (illustrative mockup, not a real screenshot)](assets/mockup-clean.svg)
 
 ## Restore
 
