@@ -53,6 +53,8 @@ def build_parser():
     c.add_argument("--item", action="append", default=[], help="only this item ID (repeatable)")
     c.add_argument("--quarantine", help="quarantine folder (default <state-dir>/quarantine)")
 
+    sub.add_parser("gui", parents=[common], help="open the graphical interface (needs tkinter)")
+
     q = sub.add_parser("quarantine", help="inspect or undo quarantined items")
     qs = q.add_subparsers(dest="qcommand")
     qs.required = True
@@ -298,12 +300,17 @@ def cmd_quarantine(a, env, lang):
     return 1 if res["refused"] else 0
 
 
+def cmd_gui(a, env, lang):
+    from . import gui  # lazy: tkinter is optional
+    return gui.run(env, lang)
+
+
 def main(argv=None):
     args = build_parser().parse_args(argv)
     env = env_from_args(args)
     lang = args.lang or i18n.detect_lang(env.environ)
     handlers = {"scan": cmd_scan, "repair": cmd_repair, "restore": cmd_restore,
-                "clean": cmd_clean, "quarantine": cmd_quarantine}
+                "clean": cmd_clean, "quarantine": cmd_quarantine, "gui": cmd_gui}
     return handlers[args.command](args, env, lang)
 
 
