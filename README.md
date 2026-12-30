@@ -1,3 +1,7 @@
+<p align="center"><img src="assets/logo-wordmark.svg" alt="Epic Disk Doctor" width="520"></p>
+
+<p align="center">Licencia/License: MIT · Python 3.8+ · Windows + Linux/Heroic · stdlib only</p>
+
 # Epic Disk Doctor
 
 **Español primero · English below** ([ir al inglés](#english))
@@ -5,7 +9,7 @@
 Herramienta gratuita y de código abierto (MIT), solo Python 3.8+ y biblioteca estándar. Sin red, sin telemetría, sin dependencias de pago.
 Autor: Anthony Atencio (Elementx Corporation).
 
-> ⚠️ **Estado: v0.1 (Parte 1: motor + CLI).** Probada solo con estructuras de carpetas *simuladas* en pruebas automáticas. **Aún NO verificada contra un Epic Games Launcher real de Windows ni contra un Heroic real.** Lee las [limitaciones](#limitaciones) antes de usar `--apply`.
+> ⚠️ **Estado: v0.1 (motor + CLI + GUI + marca).** Probada solo con estructuras de carpetas *simuladas* en pruebas automáticas. **Aún NO verificada contra un Epic Games Launcher real de Windows ni contra un Heroic real.** Lee las [limitaciones](#limitaciones) antes de usar `--apply`.
 
 ## Qué hace y por qué
 
@@ -61,6 +65,20 @@ epic-disk-doctor scan --heroic-config ~/.config/heroic     # ruta no estándar
 
 Busca `legendaryConfig/legendary/installed.json` en `$XDG_CONFIG_HOME/heroic`, `~/.config/heroic` y Flatpak (`~/.var/app/com.heroicgameslauncher.hgl/config/heroic`). Logs de Heroic de más de 30 días y carpetas de caché; los prefijos de Wine solo se *listan* (informativo).
 
+## Interfaz gráfica / GUI
+
+```
+epic-disk-doctor gui
+```
+
+Ventana con tema oscuro (necesita `tkinter`), tarjetas de resumen, barras de GB por elemento y animaciones. **Simulacro activado por defecto:** las acciones solo muestran una vista previa hasta que lo desactivas y confirmas. Usa las mismas funciones que la CLI (copia de seguridad, cuarentena, nunca borra).
+
+> ⚠️ **Honestidad:** las imágenes siguientes son **ilustraciones (mockups) con datos de ejemplo, no capturas reales**. La GUI **aún no se ha verificado en una pantalla real, ni en Windows, ni con Heroic.**
+
+![Resumen (mockup)](assets/mockup-summary.svg)
+![Juegos (mockup)](assets/mockup-games.svg)
+![Limpieza (mockup)](assets/mockup-clean.svg)
+
 ## Restaurar
 
 ```
@@ -95,7 +113,7 @@ Epic Disk Doctor añade soporte para **Heroic/Linux**, un informe de GB multipla
 
 ## Hoja de ruta
 
-- Parte 2: interfaz gráfica y marca (aún no incluida; no hay subcomando `gui`).
+- Interfaz gráfica (`gui`) y marca incluidas, pero la GUI aún sin verificar en pantalla real, Windows ni Heroic.
 - Verificación con instalaciones reales de Windows y Heroic.
 - Idea futura, solo como texto de hoja de ruta: una edición opcional "Pro" de pago único con extras de comodidad. **Hoy no se vende nada y este repositorio no contiene código ni enlaces de pago**; el núcleo seguirá siendo gratuito y MIT.
 
@@ -105,12 +123,16 @@ Más: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) · [docs/EXAMPLE_OUTPUT.md](d
 
 <a id="english"></a>
 
+<p align="center"><img src="assets/logo.svg" alt="Epic Disk Doctor logo" width="120"></p>
+
 # Epic Disk Doctor (English)
+
+License: MIT · Python 3.8+ · Windows + Linux/Heroic · stdlib only
 
 Free, open-source (MIT) tool; pure Python 3.8+, standard library only. No network, no telemetry, no paid dependencies.
 Author: Anthony Atencio (Elementx Corporation).
 
-> ⚠️ **Status: v0.1 (Part 1: core engine + CLI).** Tested only against *simulated* folder layouts in automated tests. **NOT yet verified against a real Windows Epic Games Launcher or a real Heroic install.** Read the [limitations](#limitations) before using `--apply`.
+> ⚠️ **Status: v0.1 (core engine + CLI + GUI + branding).** Tested only against *simulated* folder layouts in automated tests. **NOT yet verified against a real Windows Epic Games Launcher or a real Heroic install.** Read the [limitations](#limitations) before using `--apply`.
 
 ## What and why
 
@@ -166,6 +188,20 @@ epic-disk-doctor scan --heroic-config ~/.config/heroic     # non-standard locati
 
 Looks for `legendaryConfig/legendary/installed.json` under `$XDG_CONFIG_HOME/heroic`, `~/.config/heroic` and Flatpak (`~/.var/app/com.heroicgameslauncher.hgl/config/heroic`). Heroic logs older than 30 days and cache folders; Wine prefixes are only *listed* (informational).
 
+## GUI
+
+```
+epic-disk-doctor gui
+```
+
+Dark-theme window (needs `tkinter`) with summary cards, per-item GB bars and animations. **Dry-run is ON by default:** actions only show a preview until you switch it off and confirm. It uses the same functions as the CLI (backup first, quarantine, never deletes).
+
+> ⚠️ **Honesty note:** the images below are **illustrative mockups with sample data, not real screenshots**. The GUI has **not yet been verified on a real display, on Windows, or with Heroic.**
+
+![Summary (mockup)](assets/mockup-summary.svg)
+![Games (mockup)](assets/mockup-games.svg)
+![Cleanup (mockup)](assets/mockup-clean.svg)
+
 ## Restore
 
 ```
@@ -200,7 +236,7 @@ Epic Disk Doctor adds **Heroic/Linux** support, a cross-platform GB report (cach
 
 ## Roadmap
 
-- Part 2: GUI and branding (not included yet; there is no `gui` subcommand).
+- GUI (`gui`) and branding are included, but the GUI is not yet verified on a real display, Windows or Heroic.
 - Verification on real Windows and Heroic installs.
 - Future idea, roadmap text only: an optional one-time-payment "Pro" edition with convenience extras. **Nothing is sold today; this repository contains no payment code or links**, and the core stays free and MIT.
 

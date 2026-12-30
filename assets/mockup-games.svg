@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="700" viewBox="0 0 1060 700" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Epic Disk Doctor - games mockup (illustrative sample data)</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="0.0" y="0.0" width="1060.0" height="700.0" rx="0" fill="#0f1220"/>
+<rect x="0.0" y="0.0" width="210.0" height="700.0" rx="0" fill="#181c30"/>
+<rect x="22" y="28" width="52" height="52" rx="14" fill="url(#g)"/>
+<rect x="44.0" y="38.0" width="8.0" height="32.0" rx="2" fill="#ffffff"/>
+<rect x="32.0" y="50.0" width="32.0" height="8.0" rx="2" fill="#ffffff"/>
+<text x="90.0" y="50.0" font-size="15" fill="#e6e8f2" font-weight="bold" text-anchor="start">Epic Disk</text>
+<text x="90.0" y="72.0" font-size="15" fill="#22d3ee" font-weight="bold" text-anchor="start">Doctor</text>
+<circle cx="34" cy="151" r="8" fill="none" stroke="#8b90a8" stroke-width="2"/><circle cx="34" cy="151" r="3.5" fill="#8b90a8"/>
+<text x="60.0" y="156.0" font-size="12" fill="#e6e8f2" font-weight="normal" text-anchor="start">Resumen</text>
+<rect x="12.0" y="180.0" width="186.0" height="42.0" rx="10" fill="#7c5cff" opacity="0.3"/>
+<rect x="26" y="193" width="16" height="16" rx="3" fill="none" stroke="#22d3ee" stroke-width="2"/><rect x="31" y="198" width="6" height="6" fill="#22d3ee"/>
+<text x="60.0" y="206.0" font-size="12" fill="#e6e8f2" font-weight="normal" text-anchor="start">Juegos</text>
+<path d="M34 242 L37 248 L43 251 L37 254 L34 260 L31 254 L25 251 L31 248 Z" fill="#8b90a8"/>
+<text x="60.0" y="256.0" font-size="12" fill="#e6e8f2" font-weight="normal" text-anchor="start">Limpieza</text>
+<rect x="26" y="294" width="16" height="14" rx="2" fill="none" stroke="#8b90a8" stroke-width="2"/><rect x="30" y="298" width="8" height="3" fill="#8b90a8"/>
+<text x="60.0" y="306.0" font-size="12" fill="#e6e8f2" font-weight="normal" text-anchor="start">Cuarentena</text>
+<path d="M27 348 A8 8 0 1 1 31 358" fill="none" stroke="#8b90a8" stroke-width="2"/><path d="M27 348 l-5 -1 l3 -5 Z" fill="#8b90a8"/>
+<text x="60.0" y="356.0" font-size="12" fill="#e6e8f2" font-weight="normal" text-anchor="start">Copias</text>
+<text x="24.0" y="610.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">Idioma / Language</text>
+<rect x="24.0" y="624.0" width="62.0" height="28.0" rx="8" fill="#7c5cff"/>
+<text x="55.0" y="643.0" font-size="11" fill="#e6e8f2" font-weight="bold" text-anchor="middle">ES</text>
+<rect x="94.0" y="624.0" width="62.0" height="28.0" rx="8" fill="#0f1220"/>
+<text x="125.0" y="643.0" font-size="11" fill="#e6e8f2" font-weight="bold" text-anchor="middle">EN</text>
+<text x="635.0" y="684.0" font-size="11" fill="#8b90a8" font-weight="normal" text-anchor="middle">Mockup / ilustrativo (datos de ejemplo) — not a real screenshot</text>
+<text x="240.0" y="56.0" font-size="24" fill="#e6e8f2" font-weight="bold" text-anchor="start">Juegos / Games</text>
+<text x="978.0" y="54.0" font-size="11" fill="#8b90a8" font-weight="normal" text-anchor="end">Solo vista previa (simulacro) / Preview only (dry-run)</text>
+<rect x="990.0" y="38.0" width="40.0" height="22.0" rx="11" fill="#34d399"/>
+<circle cx="1019" cy="49" r="8" fill="#e6e8f2"/>
+<rect x="240.0" y="90.0" width="790.0" height="70.0" rx="12" fill="#181c30"/>
+<text x="256.0" y="112.0" font-size="13" fill="#e6e8f2" font-weight="bold" text-anchor="start">Example Game Alpha</text>
+<text x="256.0" y="132.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">D:\Juegos\ExampleAlpha</text>
+<rect x="899.2" y="98.0" width="114.8" height="22.0" rx="11" fill="#fbbf24" opacity="0.22"/>
+<text x="956.6" y="113.0" font-size="10" fill="#fbbf24" font-weight="bold" text-anchor="middle">MOVIDO / MOVED</text>
+<text x="910.0" y="113.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="end">96.4 GB</text>
+<rect x="256.0" y="144.0" width="758.0" height="6.0" rx="3" fill="#0f1220"/>
+<rect x="256.0" y="144.0" width="758.0" height="6.0" rx="3" fill="#fbbf24"/>
+<rect x="240.0" y="170.0" width="790.0" height="70.0" rx="12" fill="#181c30"/>
+<text x="256.0" y="192.0" font-size="13" fill="#e6e8f2" font-weight="bold" text-anchor="start">Example Game Beta</text>
+<text x="256.0" y="212.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">E:\Epic\ExampleBeta</text>
+<rect x="985.6" y="178.0" width="28.4" height="22.0" rx="11" fill="#34d399" opacity="0.22"/>
+<text x="999.8" y="193.0" font-size="10" fill="#34d399" font-weight="bold" text-anchor="middle">OK</text>
+<text x="910.0" y="193.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="end">58.2 GB</text>
+<rect x="256.0" y="224.0" width="758.0" height="6.0" rx="3" fill="#0f1220"/>
+<rect x="256.0" y="224.0" width="457.6" height="6.0" rx="3" fill="#34d399"/>
+<rect x="240.0" y="250.0" width="790.0" height="70.0" rx="12" fill="#181c30"/>
+<text x="256.0" y="272.0" font-size="13" fill="#e6e8f2" font-weight="bold" text-anchor="start">Example Game Gamma</text>
+<text x="256.0" y="292.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">/mnt/disk2/Games/ExampleGamma</text>
+<rect x="906.4" y="258.0" width="107.6" height="22.0" rx="11" fill="#f87171" opacity="0.22"/>
+<text x="960.2" y="273.0" font-size="10" fill="#f87171" font-weight="bold" text-anchor="middle">ROTO / BROKEN</text>
+<text x="910.0" y="273.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="end">41.7 GB</text>
+<rect x="256.0" y="304.0" width="758.0" height="6.0" rx="3" fill="#0f1220"/>
+<rect x="256.0" y="304.0" width="327.9" height="6.0" rx="3" fill="#f87171"/>
+<rect x="240.0" y="330.0" width="790.0" height="70.0" rx="12" fill="#181c30"/>
+<text x="256.0" y="352.0" font-size="13" fill="#e6e8f2" font-weight="bold" text-anchor="start">Example Game Delta</text>
+<text x="256.0" y="372.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">D:\Juegos\ExampleDelta</text>
+<rect x="985.6" y="338.0" width="28.4" height="22.0" rx="11" fill="#34d399" opacity="0.22"/>
+<text x="999.8" y="353.0" font-size="10" fill="#34d399" font-weight="bold" text-anchor="middle">OK</text>
+<text x="910.0" y="353.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="end">23.9 GB</text>
+<rect x="256.0" y="384.0" width="758.0" height="6.0" rx="3" fill="#0f1220"/>
+<rect x="256.0" y="384.0" width="187.9" height="6.0" rx="3" fill="#34d399"/>
+<rect x="240.0" y="410.0" width="790.0" height="70.0" rx="12" fill="#181c30"/>
+<text x="256.0" y="432.0" font-size="13" fill="#e6e8f2" font-weight="bold" text-anchor="start">Example Game Epsilon</text>
+<text x="256.0" y="452.0" font-size="10" fill="#8b90a8" font-weight="normal" text-anchor="start">E:\Epic\ExampleEpsilon</text>
+<rect x="985.6" y="418.0" width="28.4" height="22.0" rx="11" fill="#34d399" opacity="0.22"/>
+<text x="999.8" y="433.0" font-size="10" fill="#34d399" font-weight="bold" text-anchor="middle">OK</text>
+<text x="910.0" y="433.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="end">12.3 GB</text>
+<rect x="256.0" y="464.0" width="758.0" height="6.0" rx="3" fill="#0f1220"/>
+<rect x="256.0" y="464.0" width="96.7" height="6.0" rx="3" fill="#34d399"/>
+<rect x="240.0" y="498.0" width="230.0" height="36.0" rx="10" fill="#7c5cff"/>
+<text x="355.0" y="520.0" font-size="12" fill="#e6e8f2" font-weight="bold" text-anchor="middle">Reparar registros / Repair records</text>
+</svg>
