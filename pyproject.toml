@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epic-disk-doctor"
+version = "0.1.0"
+description = "Find Epic Games Launcher / Heroic games that would re-download, repair install records, and report cache and orphan disk space. Dry-run by default; quarantine instead of delete."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Anthony Atencio (Elementx Corporation)" }]
+keywords = ["epic games", "heroic", "legendary", "disk", "cleanup"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+epic-disk-doctor = "epic_disk_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["epic_disk_doctor"]
