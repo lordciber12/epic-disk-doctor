@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t">
+  <title id="t">Epic Disk Doctor social preview</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#0f1220"/>
+  <ellipse cx="640" cy="230" rx="560" ry="300" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="8" fill="url(#g)"/>
+  <rect x="0" y="632" width="1280" height="8" fill="url(#g)"/>
+  <g transform="translate(520 40) scale(0.480)">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#0f1220"/>
+  <rect x="24" y="24" width="464" height="464" rx="100" fill="none" stroke="url(#g)" stroke-width="8"/>
+  <!-- disk -->
+  <circle cx="256" cy="226" r="150" fill="none" stroke="url(#g)" stroke-width="14" opacity="0.35"/>
+  <!-- game controller body -->
+  <path d="M148 168 H364 C406 168 428 206 440 270 C450 322 440 372 404 372 C378 372 364 354 348 338 C338 328 328 324 316 324 H196 C184 324 174 328 164 338 C148 354 134 372 108 372 C72 372 62 322 72 270 C84 206 106 168 148 168 Z" fill="url(#g)"/>
+  <!-- d-pad -->
+  <rect x="140" y="226" width="56" height="16" rx="8" fill="#0f1220"/>
+  <rect x="160" y="206" width="16" height="56" rx="8" fill="#0f1220"/>
+  <!-- buttons -->
+  <circle cx="352" cy="214" r="11" fill="#0f1220"/>
+  <circle cx="384" cy="244" r="11" fill="#0f1220"/>
+  <!-- medical cross -->
+  <rect x="236" y="196" width="40" height="112" rx="12" fill="#ffffff"/>
+  <rect x="200" y="232" width="112" height="40" rx="12" fill="#ffffff"/>
+  <!-- disk activity line -->
+  <path d="M96 426 H190 L212 396 L240 452 L266 410 L284 426 H416" fill="none" stroke="#e6e8f2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+</g>
+  <text x="640" y="350" fill="#ffffff" font-size="74" font-weight="700" text-anchor="middle">Epic Disk Doctor</text>
+  <text x="640" y="415" fill="#e6e8f2" font-size="28" text-anchor="middle">Find the Epic games that would re-download, repair install records,</text>
+  <text x="640" y="452" fill="#e6e8f2" font-size="28" text-anchor="middle">and reclaim cache/orphan space - safely.</text>
+  <text x="640" y="500" fill="#9aa3c7" font-size="22" text-anchor="middle">Encuentra los juegos de Epic que se volverían a descargar y recupera espacio, sin riesgo.</text>
+  <rect x="340" y="540" width="600" height="52" rx="26" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <text x="640" y="575" fill="#22d3ee" font-size="26" font-weight="600" text-anchor="middle">Free - Open source - Windows + Linux</text>
+</svg>
