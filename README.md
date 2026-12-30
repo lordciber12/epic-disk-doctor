@@ -32,7 +32,7 @@ epic-disk-doctor scan
 
 <p align="center">⭐ <b>Star the repo / Dale una estrella al repo</b> if it saves you a re-download · si te ahorra una descarga.</p>
 
-<p align="center"><a href="#english">English ↓</a> · <a href="#espanol">Español ↓</a></p>
+<p align="center"><a href="#english">English ↓</a> · <a href="#espanol">Español ↓</a> · <a href="#support-the-project">Support · Apoya ♥</a></p>
 
 <a id="espanol"></a>
 
@@ -167,7 +167,17 @@ Epic Disk Doctor añade soporte para **Heroic/Linux**, un informe de GB multipla
 
 - Interfaz gráfica (`gui`) y marca incluidas, pero la GUI aún sin verificar en pantalla real, Windows ni Heroic.
 - Verificación con instalaciones reales de Windows y Heroic.
-- Idea futura, solo como texto de hoja de ruta: una edición opcional "Pro" de pago único con extras de comodidad. **Hoy no se vende nada y este repositorio no contiene código ni enlaces de pago**; el núcleo seguirá siendo gratuito y MIT.
+- Idea futura, solo como texto de hoja de ruta: una edición opcional "Pro" de pago único con extras de comodidad. **Hoy no se vende nada y este repositorio no contiene código de cobro** (solo el enlace de donación opcional de arriba); el núcleo seguirá siendo gratuito y MIT.
+
+<a id="apoya-el-proyecto"></a>
+
+## Apoya el proyecto
+
+Epic Disk Doctor es gratuito y seguirá siéndolo. Si te ha resultado útil y te apetece, puedes invitarme a un café; es totalmente opcional y no hay ninguna presión. No se promete ningún ingreso ni se espera nada a cambio: tu uso, tus comentarios y tu estrella ya ayudan mucho. ¡Gracias!
+
+<p align="center">[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD)</p>
+
+Ko-fi / GitHub Sponsors: próximamente / coming soon
 
 Más: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) · [docs/EXAMPLE_OUTPUT.md](docs/EXAMPLE_OUTPUT.md) (DATOS FALSOS) · [SECURITY.md](SECURITY.md) · [CONTRIBUTING.md](CONTRIBUTING.md)
 
@@ -308,7 +318,17 @@ Epic Disk Doctor adds **Heroic/Linux** support, a cross-platform GB report (cach
 
 - GUI (`gui`) and branding are included, but the GUI is not yet verified on a real display, Windows or Heroic.
 - Verification on real Windows and Heroic installs.
-- Future idea, roadmap text only: an optional one-time-payment "Pro" edition with convenience extras. **Nothing is sold today; this repository contains no payment code or links**, and the core stays free and MIT.
+- Future idea, roadmap text only: an optional one-time-payment "Pro" edition with convenience extras. **Nothing is sold today; this repository contains no payment-processing code** (only the optional donation link above), and the core stays free and MIT.
+
+<a id="support-the-project"></a>
+
+## Support the project
+
+Epic Disk Doctor is free and will stay free. If it helped you and you feel like it, you can buy me a coffee; it is entirely optional and there is no pressure. No income is promised and nothing is expected in return: your use, feedback and stars already help a lot. Thank you!
+
+<p align="center">[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=selementx12%40gmail.com&no_recurring=0&currency_code=USD)</p>
+
+Ko-fi / GitHub Sponsors: coming soon / próximamente
 
 More: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) · [docs/EXAMPLE_OUTPUT.md](docs/EXAMPLE_OUTPUT.md) (FAKE DATA) · [SECURITY.md](SECURITY.md) · [CONTRIBUTING.md](CONTRIBUTING.md)
 
