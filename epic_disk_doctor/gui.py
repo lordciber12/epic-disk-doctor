@@ -639,6 +639,19 @@ class App:
         self._after_action(err, res)
 
 
+def _set_icon(root):
+    """Use assets/icon.png as the window icon when it exists and Tk can load it."""
+    try:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "assets", "icon.png")
+        if os.path.isfile(path):
+            img = tk.PhotoImage(file=path)
+            root.iconphoto(True, img)
+            root._edd_icon = img  # keep a reference so Tk does not drop it
+    except Exception:
+        pass
+
+
 def run(env, lang):
     """Open the window. -> process exit code."""
     if not _load_tk():
@@ -649,6 +662,7 @@ def run(env, lang):
     except tk.TclError as exc:
         print(NO_DISPLAY_MESSAGE.format(err=exc))
         return 1
+    _set_icon(root)
     App(root, env, lang)
     root.mainloop()
     return 0

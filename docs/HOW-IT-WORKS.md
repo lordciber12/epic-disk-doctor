@@ -43,3 +43,19 @@ Windows: `tasklist /FI "IMAGENAME eq EpicGamesLauncher.exe"`. Linux: `pgrep -i -
 ## Exit codes
 
 0 ok · 1 error / partial failure · 2 refused.
+
+## GUI (`epic-disk-doctor gui`)
+
+`epic_disk_doctor/gui.py` is a tkinter Canvas window (dark palette from `ui_model.py`: bg `#0f1220`, card `#181c30`, accent `#7c5cff`, accent2 `#22d3ee`). `tkinter` is imported lazily, so the CLI works without it; with no tkinter or no display the command prints a bilingual hint and exits 1. The GUI calls the same scan/repair/clean/restore functions as the CLI, runs scans in a background thread, and starts with **dry-run ON**: actions show a preview dialog and change nothing until you switch to "Apply for real" and confirm. It has no network code. It has **not yet been verified on a real display, on Windows or with Heroic**.
+
+If `assets/icon.png` exists and Tk can load it, it is set as the window icon (any error is ignored).
+
+## Assets (`assets/`, `tools/`)
+
+| File | What | Produced by |
+|---|---|---|
+| `assets/logo.svg`, `assets/logo-wordmark.svg` | Original logo (controller/disk with a medical cross, violet-to-cyan gradient). Not Epic's logo. | hand-written SVG |
+| `assets/icon.png` | 256x256 RGBA window icon | `python3 tools/make_assets.py` (stdlib `zlib`/`struct`; deterministic) |
+| `assets/mockup-summary.svg`, `mockup-games.svg`, `mockup-clean.svg` | Illustrations of the dark UI with made-up sample data. **Not screenshots**; each carries a footer saying so. | `python3 tools/make_mockups.py` (stdlib; deterministic) |
+
+Both scripts accept an optional output path/directory argument. `tests/test_assets.py` checks that the assets exist, the SVGs parse as XML and the PNG header is valid.
